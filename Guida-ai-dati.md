@@ -1,27 +1,5 @@
 Guida ai dati sul Lavoro
-
-Introduzione
-Occupazione passata/attuale
-Fonte dati: ISTAT
-Fonte dati: ISFOL
-Vocabolario Settori Economici
-Vocabolario Professioni
-Fonte: Atlante delle professioni
-Previsione Occupazione (assunzioni)
-Fonte dati: UnionCamere
-Competenze, Conoscenze, Professioni
-Competenze richieste
-Posizioni aperte
-Destinazione Universitari
-Sbocchi occupazionali Corsi Universitari
-Malattie e infortuni
-Guadagni medi delle professioni
-Tasso di disoccupazione
-Ore lavorate
-Dati locali
-
-
-Introduzione
+# Introduzione
 Abbiamo preso spunto da questa fantastica data guide inglese per iniziare questa guida a #sod15 #hacklavoro
 https://docs.google.com/document/d/1no0lIZLkX-08dyPPOlnh7khom6w7nPwzyS-u_0SBRfk/edit#heading=h.duntlgvzow5n
 Questo documento:
@@ -31,8 +9,9 @@ da indicazioni sul come prendere i dati
 è un luogo collaborativo per le azioni intraprese verso gli enti proprietari del dato
 può essere usato per organizzare altri hackathon sul lavoro in Italia
 può essere usato come documentazione del lavoro della community #hacklavoro
-Occupazione passata/attuale
-Fonte dati: ISTAT
+
+# Occupazione passata/attuale
+## Fonte dati: ISTAT
 http://dati.istat.it/
 sezione/dataset: occupati (trimestrali destagionalizzati)
 
@@ -105,20 +84,19 @@ http://linkedstat.spaziodati.eu/code/1.0/CL_PROFESSIONE
 http://linkedstat.spaziodati.eu/code/1.0/CL_ATECO2007_MERCE
 
 
-Fonte dati: ISFOL
+## Fonte dati: ISFOL
 
 
-Vocabolario Settori Economici
+# Vocabolario Settori Economici
 Codici ATECO:
 http://www.istat.it/it/archivio/17888
 Ateco 2007 - Versione XML
 http://linkedstat.spaziodati.eu/code/1.0/CL_ATECO2007_MERCE
 
-
 Dall’analisi dei settori si deduce che questo vocabolario non è adatto a descrivere e misurare le attività innovative che spesso sfuggono alle categorizzazioni statiche e aggiornate molto raramente (ultimo aggiornamento 2007).
 Un esempio? Fablab e coworking hanno grosse difficoltà a trovare la loro posizione!!
 
-Vocabolario Professioni 
+# Vocabolario Professioni 
 CP2011 ISTAT
 http://www.istat.it/it/archivio/18132
 http://www.istat.it/it/files/2011/04/cp2011_I-Vdigit.xls
@@ -126,7 +104,7 @@ http://www.istat.it/it/files/2011/04/cp2011_I-Vdigit.xls
 Vecchio vocabolario: ISFOL
 http://fabbisogni.isfol.it/opendata.php
 
-Mapping su linkedstat (spaziodati)
+# Mapping su linkedstat (spaziodati)
 
 ISCO08: http://www.ilo.org/public/english/bureau/stat/isco/isco08/
 Mapping conCP2011-ISCO08
@@ -146,8 +124,8 @@ http://www.atlantedelleprofessioni.it
 
 
 
-Previsione Occupazione (assunzioni)
-Fonte dati: UnionCamere
+# Previsione Occupazione (assunzioni)
+## Fonte dati: UnionCamere
 http://excelsior.unioncamere.net/xt/flash.geoChooser/scegli-archivio.php
 Si possono creare tabelle (2 dimensioni) + multiple (aggiunta dimensione anni) + 
 Esempio di tabella il piu granulare possibile:
@@ -160,12 +138,12 @@ Azione: Chiedere gli opendata a unioncamere facendo vedere il valore, un esempio
 Cartella risultato scraping : 
 https://drive.google.com/folderview?id=0B3kO2Vt4EfKlfkgtelRyeVp0M3RfakJYcnJxRUNxZDUtclQyS05XXzE4NTFYT2l4WWJwbGs&usp=sharing&tid=0B-zVxuvZcLFDfkUyY2ZqUDdEbkRKS014Mk5OUHBpcEw2ZGVzQlM2WVRHcGZicWxSS2NyVDA#list
 
-Fonte dati : ILO
+## Fonte dati : ILO
 URL : http://www.ilo.org/ilostat/faces/help_home/data_by_country/country-details?country=ITA&_afrLoop=1553002967660895#%40%3F_afrLoop%3D1553002967660895%26country%3DITA%26_adf.ctrl-state%3Duw4dycmde_164
 
 
-Competenze, Conoscenze, Professioni
-Fonte dati: ISTAT ISFOL
+# Competenze, Conoscenze, Professioni
+## Fonte dati: ISTAT ISFOL
 http://fabbisogni.isfol.it/dati.php
 http://fabbisogni.isfol.it/downloads/navigatore.zip
 [..\navigatore\navigatore\dbdir\fabbisogni\professioni.MYI/MYD/frm] 
@@ -175,11 +153,12 @@ http://fabbisogni.isfol.it/downloads/navigatore.zip
 http://fabbisogni.isfol.it/opendata.php
 http://fabbisogni.isfol.it/downloads/json_dati.txt
 http://fabbisogni.isfol.it/downloads/json_metadati.txt
-Competenze richieste
-Fonte dati: Unioncamere
+
+# Competenze richieste
+## Fonte dati: Unioncamere
 http://excelsior.unioncamere.net/index.php?option=com_jumi&fileid=3&Itemid=58
 
-Posizioni aperte
+# Posizioni aperte
 I dati di cliclavoro: 
 SISCO (Sistema Informativo Statistico delle Comunicazioni Obbligatorie) non sembrano essere open. 
 http://www.cliclavoro.gov.it/Barometro-Del-Lavoro/Pagine/Andamento-Mercato-Lavoro.aspx
@@ -187,15 +166,15 @@ Per avere list per stringa professioni:
 http://www.cliclavoro.gov.it/Cittadini/Pagine/RisultatiRicerca.aspx?descrizione=addetto+a+mansioni+d%5C%27ordine+di+segreteria
 
 
-fare scarping sui siti di annunci
+# fare scraping sui siti di annunci
 Usare api come glassglassdoor
-estrarre skiils da testo non strutturato
+estrarre skills da testo non strutturato
 http://elisit.cental.be/  (http://www.aclweb.org/anthology/W13-5011)
 https://github.com/jikechong/employment_skill_set_analysis
 https://github.com/datamusing/employment_skills_extraction 
 
 
-Destinazione Universitari
+# Destinazione Universitari
 Non esiste questo dato completo.
 Per crearlo si dovrebbero incrociare i db miur e inps
 
@@ -209,20 +188,20 @@ Sbocchi occupazionali Corsi Universitari
 Fonte dati: MIUR (schede SUA)
 Informazioni visibili su universitaly
 
-Malattie e infortuni
+# Malattie e infortuni
 Fonte dati: Inail
 http://bdprofessioni.inail.it/bdp/
 
-Guadagni medi delle professioni
+# Guadagni medi delle professioni
 Fonte: ISTAT
 
-Tasso di disoccupazione
+# Tasso di disoccupazione
 Fonte: ISTAT
 
 
-Ore lavorate
+# Ore lavorate
 
-Altri datasets
+# Altri datasets
 https://docs.google.com/spreadsheets/d/1cXvKAEq_qdMg3m605WK01gZGBIp2K9mOFEYdNcu-ipc/edit#gid=0
 
-Dati locali
+# Dati locali
