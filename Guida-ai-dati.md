@@ -159,12 +159,13 @@ http://fabbisogni.isfol.it/downloads/json_metadati.txt
 http://excelsior.unioncamere.net/index.php?option=com_jumi&fileid=3&Itemid=58
 
 # Posizioni aperte
-I dati di cliclavoro: 
+## I dati di cliclavoro: 
 SISCO (Sistema Informativo Statistico delle Comunicazioni Obbligatorie) non sembrano essere open. 
 http://www.cliclavoro.gov.it/Barometro-Del-Lavoro/Pagine/Andamento-Mercato-Lavoro.aspx
 Per avere list per stringa professioni:
 http://www.cliclavoro.gov.it/Cittadini/Pagine/RisultatiRicerca.aspx?descrizione=addetto+a+mansioni+d%5C%27ordine+di+segreteria
 
+[Scraping di cliclavoro](Scraping di cliclavoro)
 
 # fare scraping sui siti di annunci
 Usare api come glassglassdoor
